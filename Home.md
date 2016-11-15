@@ -24,3 +24,13 @@ KiteQ ![image](https://github.com/blackbeans/kiteq/blob/master/doc/logo.jpg)
     ├── handler           KiteQ所需要的处理Handler
     ├── kiteq.go          KiteQ对外启动入口        
     └── server             KiteQ的Server端组装需要的组件
+
+##### Client Supported：
+
+[Go-Client](https://github.com/blackbeans/kiteq-client-go)
+
+[Java-Client](https://github.com/blackbeans/kiteq-client-java)
+
+[PHP-Client](https://github.com/blackbeans/kiteq-client-php)
+
+[CPP-Client](https://github.com/quguangjie/kiteq-client-cpp)
