@@ -34,3 +34,20 @@ KiteQ ![image](https://github.com/blackbeans/kiteq/blob/master/doc/logo.jpg)
 [PHP-Client](https://github.com/blackbeans/kiteq-client-php)
 
 [CPP-Client](https://github.com/quguangjie/kiteq-client-cpp)
+
+
+#### Donate
+
+
+![image](https://github.com/blackbeans/kiteq/blob/master/doc/qcode.png)
+
+
+#### Contact us 
+
+Mail: blackbeans.zc@gmail.com
+
+QQ: 136448723
+
+QQ Group: 139685004(Kiteq实战群)
+
+
