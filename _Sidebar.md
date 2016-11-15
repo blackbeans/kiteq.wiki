@@ -17,3 +17,6 @@
 * [QuickStart](https://github.com/blackbeans/kiteq/wiki/quickstart)
 
 * [Developer Guide](https://github.com/blackbeans/kiteq/wiki/developer)
+   
+   * [Clients Supported](https://github.com/blackbeans/kiteq/wiki/clients) 
+
