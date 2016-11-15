@@ -1,7 +1,7 @@
 #### KiteQ 持久层存储
  
 KiteQ提供三种不同可靠级别的存储适用于不同的可靠级别场景。
-当然你也可以自定义自己的存储，只要实现IKiteStore接口(https://github.com/blackbeans/kiteq-common/blob/master/store/kite_store.go#L72)即可。其实如果可以可以尝试一下rocksdb。
+
 
 * 存储支持：
  
@@ -31,4 +31,10 @@ KiteQ提供三种不同可靠级别的存储适用于不同的可靠级别场景
   - Mysql M-S (https://github.com/blackbeans/kiteq-common/tree/master/store/mysql)
 
     基于Mysql的Master-Slave结构存储消息，并基于database/sql包优化写入，做到批量写入、更新、删除操作。
+
+  - More ...
+  
+    你也可以自定义自己的存储，只要实现IKiteStore接口(https://github.com/blackbeans/kiteq-common/blob/master/store/kite_store.go#L72)即可。其实如果可以可以尝试一下rocksdb。
+
+ 
 
