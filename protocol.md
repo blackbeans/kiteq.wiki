@@ -18,5 +18,7 @@ KiteQ以及kiteq-client-go(https://github.com/blackbeans/kiteq-client-go)都是�
 
   - Consume Message 
 
+  - HeartBeat
+
 
 
