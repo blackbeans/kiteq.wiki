@@ -1,6 +1,6 @@
 * [Core Concept](https://github.com/blackbeans/kiteq/wiki/core-concept)
 
-* [Architecture & Design](https://github.com/blackbeans/kiteq/wiki/arch)
+* [Architecture & Design](https://github.com/blackbeans/kiteq/wiki/overview)
   
    * [Overview](https://github.com/blackbeans/kiteq/wiki/overview)
 
