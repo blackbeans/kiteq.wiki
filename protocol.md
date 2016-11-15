@@ -1,6 +1,6 @@
 #### KiteQ网络通讯
 
-KiteQ以及kiteq-client-go(https://github.com/blackbeans/kiteq-client-go)都是基于turbo(https://github.com/blackbeans/turbo)的网络框架开发.
+KiteQ以及kiteq-client-go(https://github.com/blackbeans/kiteq-client-go) 都是基于turbo(https://github.com/blackbeans/turbo) 的网络框架开发.
 
 * 序列化协议
    
