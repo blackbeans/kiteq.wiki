@@ -1,11 +1,5 @@
 * [Core Concept](https://github.com/blackbeans/kiteq/wiki/core-concept)
 
-   * [发送、订阅分组](https://github.com/blackbeans/kiteq/wiki/group)
-
-   * [Topic](https://github.com/blackbeans/kiteq/wiki/topic)
-
-   * [订阅关系](https://github.com/blackbeans/kiteq/wiki/binding)
-
 * [Architecture & Design](https://github.com/blackbeans/kiteq/wiki/arch)
   
    * [Overview](https://github.com/blackbeans/kiteq/wiki/overview)
