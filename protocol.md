@@ -19,7 +19,7 @@ KiteQ以及kiteq-client-go(https://github.com/blackbeans/kiteq-client-go)都是�
 	|Length(4B)|Opaque(4B)|CmdType(1B)|Version(2B)|Extension(8B)|BodyLen(4B)|Body|
 	---------------------------------------------------------------------------
 ```
-   
+   - 采用二进制协议，SeqId作为请求应答对应。
 
 * Communicate Protocol 
  
