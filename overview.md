@@ -1,5 +1,5 @@
 #### 模块图
-  ![image](https://github.com/blackbeans/kiteq/tree/master/doc/kiteq_dep.png)
+  ![image](https://github.com/blackbeans/kiteq/blob/master/doc/kiteq_dep.png)
 
   - 描述：
 
@@ -10,7 +10,7 @@
     [Turbo](https://github.com/blackbeans/turbo) 提供通用网络层的封装
 
 #### 架构图
-  ![image](https://github.com/blackbeans/kiteq/tree/master/doc/kiteq_arch.png)
+  ![image](https://github.com/blackbeans/kiteq/blob/master/doc/kiteq_arch.png)
   
   - 流程描述：
     
