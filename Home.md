@@ -1,4 +1,4 @@
-KiteQ ![image](./doc/logo.jpg)
+KiteQ ![image](https://github.com/blackbeans/kiteq/blob/master/doc/logo.jpg)
 =======
 
 基于go+protobuff实现的多种持久化方案的mq框架
